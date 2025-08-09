@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FORM</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <center>
+    <h1>Login Form</h1>
+    
+    </center>
+    <form>
+        <div>
+           <label for="name"><b>NAME : </b></label>
+           <input type="text" name="Name" id="name" placeholder="Enter your name">
+        </div>
+        <div>
+           <label for="dept"><B>DEPT : </B> </label>
+            <select name = "dept" id = "dept">
+                <option value = "Select">Select</option>
+                <option value = "CSE">CSE</option>
+                <option value = "ECE">ECE</option>
+                <option value = "IT">IT</option>
+                <option value = "EEE">EEE</option>
+                <option value = "AIDS">AIDS</option>
+                <option value = "CYBER">CYBER</option>
+                <option value = "BME">BME</option>
+                <option value = "MECH">MECH</option>
+                <option value = "VLSI">VLSI</option>
+
+            </select>
+        </div>
+        
+        <div>
+            <label for = "gender"><b>GENDER : </b>
+            
+            <input type = "radio"  id = "gender">Female
+            <input type = "radio" >Male
+            <input type = "radio" >Other            
+            </label>
+            
+        </div>
+        <div>
+            <label for="email"><b>EMAIL : </b></label>
+            
+            <input type="text" name="gmail" id = "mail" placeholder="Enter you email">
+        </div>
+        <div>
+            <label for ="Transport"> <b>TRANSPORT : </b></label>
+            <select name = "Transport" id = "Transport">
+                <option value = "Select">Select</option>
+                <option value = "College Bus">College Bus</option>
+                <option value = "Private Vehicle">Private Vehicle</option>
+                <option value ="Public Transport">Public Transport</option>
+                <option value = "Hostel">Hostel</option>
+                <option value ="PG">PG</option>
+            </select>
+        </div>
+        <center>
+
+                   <button  type = "button" onclick="Deva()"  class ="submit"> <h3> Submit</h3></button>
+    </center>
+    <script>
+        console.log(document.getElementById("name"));
+         console.log(document.getElementById("dept"));
+         console.log(document.getElementById("gender"));
+         console.log(document.getElementById("mail"));
+         console.log(document.getElementById("Transport"));
+
+        function Deva(){
+            console.log(document.getElementById("name").value);
+            console.log(document.getElementById("dept").value);
+             console.log(document.getElementById("gender").value);
+             console.log(document.getElementById("mail").value);
+             console.log(document.getElementById("Transport").value);
+             
+
+        }
+    </script>
+        
+           
+    </form>
+</body>
+</html>
